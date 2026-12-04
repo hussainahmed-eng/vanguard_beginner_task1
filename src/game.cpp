@@ -22,7 +22,11 @@ void playGame() {
         }
 
         if (guess == target) {
-            std::cout << "You win!\n";
+            if (attemptsRemaining == 5) {
+                std::cout << "Incredible! You guessed it on your very first try! You win!\n";
+            } else {
+                std::cout << "You win!\n";
+            }
             return;
         }
 
