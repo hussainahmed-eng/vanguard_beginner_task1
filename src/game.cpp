@@ -31,6 +31,10 @@ void playGame() {
             std::cout << "You lose! The number was " << target << ".\n";
             return;
         }
-        std::cout << "Try again!\n\n";
+        if (guess < target) {
+            std::cout << "Too low! Try again!\n\n";
+        } else {
+            std::cout << "Too high! Try again!\n\n";
+        }
     }
 }
